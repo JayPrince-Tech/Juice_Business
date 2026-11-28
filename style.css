@@ -1,0 +1,21 @@
+/*colors (,dark green,beige)*/
+body{
+  color: dark_green;
+}
+
+h1{
+color: beige;
+text-align: center;
+}
+
+h2{
+text-align: center;
+color: beige;
+}
+
+.nav{
+color: beige;
+text-align: center;
+font-family: Sans Serif;
+}
+  
