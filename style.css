@@ -13,11 +13,12 @@ text-align: center;
 color: beige;
 }
 
-.nav a{
+.nav-links{
 color: beige;
 text-align: center;
 font-family: Sans Serif;
 display: flex;
+  padding: 3px;
 }
 
 .nav-bar{
