@@ -13,10 +13,14 @@ text-align: center;
 color: beige;
 }
 
-.nav{
+.nav a{
 color: beige;
 text-align: center;
 font-family: Sans Serif;
 display: flex;
+}
+
+.nav-bar{
+
 }
   
